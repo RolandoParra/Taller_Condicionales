@@ -50,6 +50,6 @@ print("██║  ██║███████╗███████║╚�
 print("╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═════╝  ╚═════╝ ╚══════╝")
 print()
 print()
-print("el nuevo precio es: " + str("c"))
+print("el nuevo precio es: " + str(c))
 print()
 input("(Presione 'Enter' para salir)")
